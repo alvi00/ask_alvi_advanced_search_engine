@@ -1,0 +1,102 @@
+d:/ask_alvi_Ai/
+├─] .env (ignored)
+├── .github/
+│   └── FUNDING.yml
+├── .gitignore
+├─] .next/ (ignored)
+├── app/
+│   ├── action.tsx
+│   ├── config.tsx
+│   ├── function-calling.tsx
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── tools/
+│       ├── contentProcessing.tsx
+│       ├── generateRelevantQuestions.tsx
+│       ├── mentionFunctions/
+│       │   ├── falAiStableDiffusion3Medium.ts
+│       │   ├── portKeyAIGateway.ts
+│       │   ├── portKeyAIGatewayTogetherAI.ts
+│       │   ├── streamChatCompletion.ts
+│       │   └── structuredUnlockSummarize.ts
+│       ├── mentionToolConfig.tsx
+│       ├── mentionTools.tsx
+│       ├── rateLimiting.tsx
+│       ├── searchProviders.tsx
+│       ├── semanticCache.tsx
+│       └── streamingChatCompletion.tsx
+├── bun.lockb
+├── components/
+│   ├── answer/
+│   │   ├── FinancialChart.tsx
+│   │   ├── FollowUpComponent.tsx
+│   │   ├── ImageGenerationComponent.tsx
+│   │   ├── ImagesComponent.tsx
+│   │   ├── InitialQueries.tsx
+│   │   ├── LLMResponseComponent.tsx
+│   │   ├── Map.tsx
+│   │   ├── MapDetails.tsx
+│   │   ├── RateLimit.tsx
+│   │   ├── SearchResultsComponent.tsx
+│   │   ├── ShoppingComponent.tsx
+│   │   ├── Spotify.tsx
+│   │   ├── UserMessageComponent.tsx
+│   │   └── VideosComponent.tsx
+│   ├── external-link.tsx
+│   ├── header.tsx
+│   ├── providers.tsx
+│   └── ui/
+│       ├── button.tsx
+│       ├── card.tsx
+│       ├── carousel.tsx
+│       ├── dialog.tsx
+│       ├── icons.tsx
+│       ├── input.tsx
+│       ├── label.tsx
+│       ├── separator.tsx
+│       ├── textarea.tsx
+│       ├── toast.tsx
+│       ├── toaster.tsx
+│       ├── tooltip.tsx
+│       └── use-toast.ts
+├── components.json
+├── docker-compose.yml
+├── Dockerfile
+├── express-api/
+│   ├── .gitignore
+│   ├── index.js
+│   ├── package-lock.json
+│   ├── package.json
+│   └── README.md
+├── git
+├── lib/
+│   ├── hooks/
+│   │   ├── chat-scroll-anchor.tsx
+│   │   ├── use-at-bottom.tsx
+│   │   └── use-enter-submit.tsx
+│   └── utils/
+│       ├── index.tsx
+│       └── tool-definition.ts
+├── LICENSE
+├── next-env.d.ts
+├─] node_modules/ (ignored)
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── public/
+│   ├── apple-touch-icon.png
+│   ├── brave.png
+│   ├── bright-data-logo.png
+│   ├── fal.svg
+│   ├── favicon-16x16.png
+│   ├── favicon.ico
+│   ├── groq.png
+│   ├── mistral.png
+│   ├── powered-by-groq.svg
+│   └── serper.png
+├── README.md
+├── style.md
+├── tailwind.config.ts
+├── tsconfig.json
+└── tsconfig.tsbuildinfo

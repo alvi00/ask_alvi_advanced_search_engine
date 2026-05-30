@@ -1,0 +1,280 @@
+/* @postcss */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 20%; /* Darker gray for better contrast on white bg */
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 0 0% 20%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 0 0% 20%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --ring: 240 5% 64.9%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 90%; /* Lighter gray for better contrast on dark bg */
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 90%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 90%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 90%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 90%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 85.7% 97.3%;
+    --ring: 240 3.7% 15.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-foreground;
+    background: transparent !important; /* Let starfield canvas show through */
+  }
+}
+
+/* Existing utility classes remain unchanged */
+.keyboard-visible {
+  transform: translateY(-100%);
+  transition: transform 0.3s ease-in-out;
+}
+
+.leaflet-popup-content p {
+  margin: 0 !important;
+}
+
+/* leaflet made me do it.. */
+.bring-to-front {
+  z-index: 99999 !important;
+}
+
+.bring-to-front-modal {
+  z-index: 99999999 !important;
+}
+
+.rate-limit-modal {
+  z-index: 999999999999 !important;
+}
+
+/* tradingview mobile */
+.my-5.tradingview-widget-container {
+  height: 150px !important;
+}
+
+/* Updated Markdown styles */
+.markdown-container {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--foreground); /* Use theme-aware text color */
+  font-size: 16px;
+}
+
+.markdown-container h1,
+.markdown-container h2,
+.markdown-container h3,
+.markdown-container h4,
+.markdown-container h5,
+.markdown-container h6 {
+  font-weight: bold;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.3em;
+  color: var(--foreground);
+}
+
+.markdown-container h1 {
+  font-size: 1.5em;
+}
+
+.markdown-container h2 {
+  font-size: 1.4em;
+}
+
+.markdown-container h3 {
+  font-size: 1.3em;
+}
+
+.markdown-container h4 {
+  font-size: 1.2em;
+}
+
+.markdown-container h5 {
+  font-size: 1.1em;
+}
+
+.markdown-container h6 {
+  font-size: 1em;
+}
+
+.markdown-container p {
+  margin-bottom: 1em;
+  color: var(--foreground);
+}
+
+.markdown-container strong {
+  font-weight: bold;
+  color: var(--foreground);
+}
+
+.markdown-container em {
+  font-style: italic;
+  color: var(--foreground);
+}
+
+.markdown-container a {
+  color: var(--primary); /* Use primary color for links */
+  text-decoration: underline;
+}
+
+.markdown-container code {
+  font-family: monospace;
+  font-size: 0.9em;
+  padding: 0.2em 0.4em;
+  background-color: var(--muted); /* Use muted background for contrast */
+  color: var(--foreground); /* Use theme-aware text color */
+  border-radius: 3px;
+}
+
+.markdown-container pre {
+  font-family: monospace;
+  font-size: 0.9em;
+  padding: 1em;
+  overflow: auto;
+  background-color: var(--muted); /* Consistent with code blocks */
+  color: var(--foreground); /* Dynamic text color */
+  border-radius: 3px;
+}
+
+.markdown-container pre code {
+  padding: 0;
+  background-color: transparent;
+}
+
+.markdown-container ul,
+.markdown-container ol {
+  margin-bottom: 1em;
+  padding-left: 2em;
+  color: var(--foreground);
+}
+
+.markdown-container ul li,
+.markdown-container ol li {
+  margin-bottom: 0.5em;
+  color: var(--foreground);
+}
+
+.markdown-container ul li {
+  list-style-type: disc;
+}
+
+.markdown-container ol li {
+  list-style-type: decimal;
+}
+
+.markdown-container blockquote {
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  border-left: 4px solid var(--border);
+  color: var(--muted-foreground);
+}
+
+.markdown-container hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.5em 0;
+}
+
+.fixed.inset-0.z-50.bg-black\/80.data-\[state\=open\]\:animate-in.data-\[state\=closed\]\:animate-out.data-\[state\=closed\]\:fade-out-0.data-\[state\=open\]\:fade-in-0 {
+  z-index: 99999;
+}
+
+.clip-yt-img {
+  margin-top: -24px;
+  clip-path: inset(30px 0 30px 0);
+}
+
+/* Google Gemini Border Animation Effect */
+.gemini-border-input {
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: 0.5rem;
+  transition:
+    border-radius 0.4s ease,
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.gemini-border-input::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  right: -3px;
+  bottom: -3px;
+  border-radius: 1.5rem;
+  background: linear-gradient(
+    45deg,
+    hsl(217, 91%, 60%),
+    hsl(142, 76%, 36%),
+    hsl(48, 89%, 50%),
+    hsl(348, 94%, 55%),
+    hsl(271, 91%, 65%),
+    hsl(217, 91%, 60%)
+  );
+  background-size: 300% 300%;
+  animation: shimmer 4s ease-in-out infinite;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.gemini-border-input:hover::before {
+  opacity: 1;
+}
+
+.gemini-border-input:hover {
+  border-radius: 1rem;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(66, 133, 244, 0.2);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
